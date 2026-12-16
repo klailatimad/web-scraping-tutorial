@@ -73,7 +73,7 @@ This section outlines the steps necessary to set up and run the Patek Philippe d
 
 Before you begin, ensure you have met the following requirements:
 
-- You have installed Python 3.x on your machine.
+- These pinned dependencies have been tested with Python 3.12.
 - You have a basic understanding of Python programming.
 
 ### Setting Up the Project
@@ -100,10 +100,10 @@ Before you begin, ensure you have met the following requirements:
 4. **Install Scrapy:** Install Scrapy within your virtual environment by running:
 
     ```sh
-    pip install scrapy
+    python -m pip install -r requirements.txt
     ```
 
-    This command installs Scrapy and all its dependencies.
+    This command installs the pinned Scrapy stack and the configured user-agent middleware.
 
 5. **Create a New Scrapy Project:** Use the Scrapy command line tool to create a new project named `patek`:
 
